@@ -2,7 +2,7 @@
 
 ## 前提条件
 
-- Node.js 20 以上
+- Node.js 24 以上
 - PostgreSQL
 - S3 互換ストレージ (開発環境では RustFS / MinIO など)
 

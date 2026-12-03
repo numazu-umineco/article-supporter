@@ -3,14 +3,15 @@
 ## 技術構成
 
 - **Vue 3.5** (`<script setup>` + Composition API)
-- **TypeScript 5.7**
-- **Vite 6.0** (ビルド + 開発サーバー)
-- **PrimeVue 4.0** (UIコンポーネント)
+- **TypeScript 5.9**
+- **Vite 6.4** (ビルド + 開発サーバー)
+- **PrimeVue 4.5** (UIコンポーネント、v5 以降は非 MIT ライセンスのため据え置き)
+- **@primeuix/themes 1.x** (テーマ、v3 以降は非 MIT ライセンスのため注意)
 - **PrimeFlex 4.0** (CSSユーティリティ)
-- **PrimeIcons 7.0** (アイコン)
+- **PrimeIcons 7.0** (アイコン、v8 以降は非 MIT ライセンスのため据え置き)
 - **Pinia 2.3** (グローバル状態管理)
 - **Vue Router 4.5** (ルーティング)
-- **markdown-it 14.1** (Markdownレンダリング)
+- **markdown-it 15** (Markdownレンダリング)
 
 ## ディレクトリ構造
 
