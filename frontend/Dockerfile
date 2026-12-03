@@ -1,5 +1,5 @@
 # ---- Build Stage ----
-FROM node:24 AS builder
+FROM node:26 AS builder
 
 WORKDIR /app
 
@@ -20,7 +20,7 @@ COPY frontend/tsconfig.json frontend/tsconfig.node.json ./frontend/
 RUN npm run build -w frontend
 
 # ---- Production Stage ----
-FROM nginx:1.30.6
+FROM nginx:1.30.8
 
 # Copy nginx template
 COPY frontend/nginx/default.conf.template /etc/nginx/templates/default.conf.template
