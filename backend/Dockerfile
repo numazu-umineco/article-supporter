@@ -1,5 +1,5 @@
 # ---- Build Stage ----
-FROM node:24 AS builder
+FROM node:26 AS builder
 
 WORKDIR /app
 
@@ -18,7 +18,7 @@ COPY backend/tsconfig.json backend/tsup.config.ts ./backend/
 RUN npm run build -w backend
 
 # ---- Production Stage ----
-FROM node:24
+FROM node:26
 
 WORKDIR /app
 

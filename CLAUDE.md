@@ -9,7 +9,7 @@ LLM (OpenAI API) とのチャットを通じて記事作成を支援し、GitHub
 | レイヤー | 技術 |
 |---------|------|
 | フロントエンド | Vite + Vue 3.5 (TypeScript) + PrimeVue 4 + PrimeFlex 4 |
-| バックエンド | Hono 4.6 (TypeScript) on Node.js |
+| バックエンド | Hono 4.13 (TypeScript) on Node.js |
 | ORM | Drizzle ORM |
 | データベース | PostgreSQL |
 | Git操作 | isomorphic-git (**必ずこれを使用すること**) |

@@ -30,7 +30,7 @@ const md = computed(() => {
     instance.renderer.rules.image = (tokens, idx, options, env, self) => {
       const token = tokens[idx]
       const src = token.attrGet('src')
-      if (src) {
+      if (typeof src === 'string' && src) {
         token.attrSet('src', imageResolver(src))
       }
       return defaultImageRender(tokens, idx, options, env, self)
@@ -49,7 +49,7 @@ const md = computed(() => {
     token.attrSet('rel', 'noopener noreferrer')
     if (baseUrl) {
       const href = token.attrGet('href')
-      if (href && !href.startsWith('http://') && !href.startsWith('https://') && !href.startsWith('#')) {
+      if (typeof href === 'string' && href && !href.startsWith('http://') && !href.startsWith('https://') && !href.startsWith('#')) {
         try {
           token.attrSet('href', new URL(href, baseUrl).toString())
         } catch {

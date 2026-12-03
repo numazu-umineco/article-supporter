@@ -2,16 +2,16 @@
 
 ## 技術構成
 
-- **Hono 4.6** (Web フレームワーク)
+- **Hono 4.13** (Web フレームワーク)
 - **@hono/node-server** (Node.js アダプタ)
-- **TypeScript 5.7**
+- **TypeScript 5.9**
 - **Drizzle ORM** + **postgres** (PostgreSQL)
 - **isomorphic-git** (Git 操作、**必ず使用すること**)
-- **openai 6.17** (LLM API)
+- **openai 7** (LLM API)
 - **@aws-sdk/client-s3** (S3互換ストレージ)
 - **@octokit/rest** + **@octokit/auth-app** (GitHub API)
 - **jose** (JWT 署名・検証)
-- **zod** (バリデーション)
+- **zod 4** (バリデーション)
 
 ## ディレクトリ構造
 
